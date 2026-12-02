@@ -36,10 +36,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/try-auroraview/auroraview"
+Homepage = "https://github.com/try-auroraview/auroraview-ai"
 Documentation = "https://try-auroraview.github.io/auroraview/"
-Repository = "https://github.com/try-auroraview/auroraview"
-Issues = "https://github.com/try-auroraview/auroraview/issues"
+Repository = "https://github.com/try-auroraview/auroraview-ai"
+Issues = "https://github.com/try-auroraview/auroraview-ai/issues"
 
 [build-system]
 requires = ["hatchling"]
