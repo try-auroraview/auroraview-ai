@@ -11,15 +11,14 @@ Frontend React agent workspace components live in
 
 ## Quick checks
 
-```powershell
-cargo test
-cargo clippy --all-targets
+```shell
+vx just@1.59.0 rust-check
+vx just@1.59.0 python-check
+vx just@1.59.0 python-check 3.11.15
 ```
 
-```powershell
-cd packages/auroraview-ai
-ruff check src tests
-pytest tests -v
-```
+CI uses VX 0.9.34 and runs the same checks on Linux and Windows. The Rust
+toolchain is pinned in `rust-toolchain.toml`; Python checks use VX-managed
+interpreters and isolated uv environments.
 
 MIT; see [LICENSE](LICENSE).
