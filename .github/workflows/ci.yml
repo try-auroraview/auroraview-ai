@@ -39,7 +39,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        python: ['3.11.15', '3.12.16']
+        python: ['3.11.15', '3.12']
     steps:
       - uses: actions/checkout@v4
       - uses: loonghao/vx@debe4f035713d28366ec0c322e0b87de2a25d2f2 # v0.9.34
